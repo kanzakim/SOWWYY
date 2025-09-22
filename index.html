@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Maaf, Aku Belajar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="bgMusic" src="assets/music.mp3" loop></audio>
+
+  <main class="container">
+    <h1 class="fade-in">Maaf.</h1>
+    <div id="typedMessage" class="fade-in-delay"></div>
+
+    <button onclick="showMessage()">Baca Pesan</button>
+    <button onclick="document.getElementById('bgMusic').play()">Putar Musik</button>
+
+    <div id="message" class="hidden">
+      <p>Aku sedang belajar jadi lebih baik. Terima kasih sudah sabar. Kalau kamu masih mau bicara, aku akan mendengarkan.</p>
+    </div>
+
+    <div class="secret-trigger" onclick="document.getElementById('secret').style.display='block'">💬</div>
+    <div id="secret" class="hidden">
+      <p>Kamu tahu arti simbol ini. Aku masih di sini.</p>
+    </div>
+
+    <p id="date"></p>
+  </main>
+
+  <footer>
+    <p>© Eka, 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
